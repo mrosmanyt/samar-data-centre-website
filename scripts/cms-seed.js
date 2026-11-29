@@ -63,7 +63,7 @@ const pick = (html, re) => { const m = html.match(re); return m ? m[1].replace(/
   pages.sort((a, b) => a.path.localeCompare(b.path));
 
   const seed = Object.assign({}, home, {
-    contact: Object.assign({ orderWhatsapp: "923489057646", supportWhatsapp: "923489057646", channel: "https://whatsapp.com/channel/0029Vb8Hycp3gvWclMCHv02Z", community: "https://chat.whatsapp.com/FA4CLYGdoZn1PXhENEAMGJ",
+    contact: Object.assign({ orderWhatsapp: "923489267783", supportWhatsapp: "923489267783", channel: "https://whatsapp.com/channel/0029Vb8Hycp3gvWclMCHv02Z", community: "https://chat.whatsapp.com/FA4CLYGdoZn1PXhENEAMGJ",
       youtube: "", facebook: "", x: "https://x.com/realmickeyai" }, home.contact || {}),
     announcement: { on: false, text: "", link: "", linkText: "Shop now", bg: "#111827", color: "#ffffff", start: "", end: "", dismissible: true },
     popup: { on: false, image: "", title: "", text: "", link: "", buttonText: "See offer", pages: "home", frequency: "day", delay: 5, start: "", end: "" },
